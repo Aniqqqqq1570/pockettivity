@@ -14,6 +14,8 @@ class Transaction extends Model
         'amount',
         'description',
         'date',
+        'client_id',
+        'category_id',
     ];
 
     public function user(): BelongsTo
